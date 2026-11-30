@@ -1,6 +1,6 @@
 export const translations = {
   it: {
-    nav: { casa: "La Casa", camere: "Camere", valle: "La Valle", recensioni: "Recensioni", dove: "Dove Siamo", contatti: "Contatti", domotica: "Domotica", prenota: "Prenota" },
+    nav: { casa: "La Casa", camere: "Camere", valle: "La Valle", recensioni: "Recensioni", dove: "Dove Siamo", contatti: "Contatti", domotica: "Domotica", webcam: "Webcam", prenota: "Prenota" },
     hero: {
       overline: "Affittacamere - Pontebernardo - Pietraporzio - Valle Stura",
       title1: "Il tuo rifugio",
@@ -247,7 +247,7 @@ export const translations = {
   },
 
   en: {
-    nav: { casa: "The House", camere: "Rooms", valle: "The Valley", recensioni: "Reviews", dove: "Find Us", contatti: "Contact", domotica: "Smart Home", prenota: "Book" },
+    nav: { casa: "The House", camere: "Rooms", valle: "The Valley", recensioni: "Reviews", dove: "Find Us", contatti: "Contact", domotica: "Smart Home", webcam: "Webcam", prenota: "Book" },
     hero: {
       overline: "Guesthouse - Pontebernardo - Pietraporzio - Valle Stura",
       title1: "Your shelter",
@@ -494,7 +494,7 @@ export const translations = {
   },
 
   fr: {
-    nav: { casa: "La Maison", camere: "Chambres", valle: "La Vallée", recensioni: "Avis", dove: "Nous trouver", contatti: "Contact", domotica: "Domotique", prenota: "Réserver" },
+    nav: { casa: "La Maison", camere: "Chambres", valle: "La Vallée", recensioni: "Avis", dove: "Nous trouver", contatti: "Contact", domotica: "Domotique", webcam: "Webcam", prenota: "Réserver" },
     hero: {
       overline: "Maison d'hôtes - Pontebernardo - Pietraporzio - Valle Stura",
       title1: "Votre refuge",
@@ -741,7 +741,7 @@ export const translations = {
   },
 
   de: {
-    nav: { casa: "Das Haus", camere: "Zimmer", valle: "Das Tal", recensioni: "Bewertungen", dove: "Anfahrt", contatti: "Kontakt", domotica: "Smart Home", prenota: "Buchen" },
+    nav: { casa: "Das Haus", camere: "Zimmer", valle: "Das Tal", recensioni: "Bewertungen", dove: "Anfahrt", contatti: "Kontakt", domotica: "Smart Home", webcam: "Webcam", prenota: "Buchen" },
     hero: {
       overline: "Gästehaus - Pontebernardo - Pietraporzio - Valle Stura",
       title1: "Ihr Zufluchtsort",

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, KeyRound } from "lucide-react";
+import { Menu, X, KeyRound, Camera } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { useLanguage } from "@/i18n/LanguageContext";
 
@@ -82,6 +82,13 @@ export const Header = () => {
             >
               <KeyRound className="h-3.5 w-3.5" /> {t("nav.domotica")}
             </Link>
+            <a
+              href="https://snapweb.labri.it/" target="_blank" rel="noopener noreferrer"
+              data-testid="nav-link-webcam"
+              className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.22em] opacity-80 hover:opacity-100 hover:text-primary transition-opacity duration-300"
+            >
+              <Camera className="h-3.5 w-3.5" /> {t("nav.webcam")}
+            </a>
           </nav>
           <div className="flex items-center gap-4">
             <LangSwitch testidPrefix="header" className="hidden sm:flex" />
@@ -149,6 +156,22 @@ export const Header = () => {
                   >
                     <KeyRound className="h-7 w-7" /> {t("nav.domotica")}
                   </Link>
+                </motion.div>
+              </span>
+              <span className="overflow-hidden">
+                <motion.div
+                  initial={{ y: "110%" }}
+                  animate={{ y: "0%" }}
+                  transition={{ duration: 0.6, delay: 0.07 * (LINKS.length + 2), ease: [0.22, 1, 0.36, 1] }}
+                >
+                  <a
+                    href="https://snapweb.labri.it/" target="_blank" rel="noopener noreferrer"
+                    data-testid="mobile-nav-link-webcam"
+                    onClick={() => setOpen(false)}
+                    className="flex items-center gap-3 font-serif text-4xl sm:text-6xl font-light tracking-tight py-1 text-primary hover:text-foreground transition-colors duration-300"
+                  >
+                    <Camera className="h-7 w-7" /> {t("nav.webcam")}
+                  </a>
                 </motion.div>
               </span>
             </nav>
