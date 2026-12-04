@@ -15,6 +15,7 @@ import { ValleyGuide } from "@/components/ValleyGuide";
 import { Webcam } from "@/components/Webcam";
 import { Reviews } from "@/components/Reviews";
 import { Booking } from "@/components/Booking";
+import { Events } from "@/components/Events";
 import { Location } from "@/components/Location";
 import { ContactSection } from "@/components/ContactSection";
 import { Footer } from "@/components/Footer";
@@ -47,6 +48,7 @@ const Home = ({ rooms, selectedRoom, setSelectedRoom, onBook }) => {
       <Reviews />
       <Booking rooms={rooms} selectedRoom={selectedRoom} setSelectedRoom={setSelectedRoom} />
       <Location />
+      <Events />
       <ContactSection />
     </main>
   );

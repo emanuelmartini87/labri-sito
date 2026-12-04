@@ -5,6 +5,8 @@ import { Menu, X, KeyRound, Camera } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { useLanguage } from "@/i18n/LanguageContext";
 
+import { eventText } from "@/i18n/events";
+
 const LANG_LABELS = { it: "IT", en: "EN", fr: "FR", de: "DE" };
 
 export const Header = () => {
@@ -28,6 +30,7 @@ export const Header = () => {
     { href: pathname === "/" ? "#valle" : "/#valle", label: t("nav.valle") },
     { href: pathname === "/" ? "#recensioni" : "/#recensioni", label: t("nav.recensioni") },
     { href: pathname === "/" ? "#dove-siamo" : "/#dove-siamo", label: t("nav.dove") },
+    { href: pathname === "/" ? "#eventi" : "/#eventi", label: eventText[lang].title },
     { href: pathname === "/" ? "#contatti" : "/#contatti", label: t("nav.contatti") },
   ];
 
