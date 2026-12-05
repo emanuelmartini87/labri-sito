@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { useLanguage } from "@/i18n/LanguageContext";
 
+import photos from "@/data/nas-photos.json";
+
 const BASE = "/immagini/Home";
 
 const ITEMS = [
@@ -11,6 +13,14 @@ const ITEMS = [
   { url: `${BASE}/GarageMoto.jpg`, alt: "Garage moto e bici — Affittacamere L'Abrì", cls: "" },
   { url: `${BASE}/Colazione2.jpg`, alt: "Locale colazioni — Affittacamere L'Abrì", cls: "col-span-2" },
 ];
+
+const originals = new Map(ITEMS.map(item => [item.url.split("/").pop(), item]));
+const gallery = photos.Galleria.map(({ name, url }) => ({
+  ...originals.get(name),
+  url,
+  alt: originals.get(name)?.alt ?? name.replace(/\.[^.]+$/, "").replace(/[-_]/g, " "),
+  cls: originals.get(name)?.cls ?? "",
+})).filter((item, index, all) => all.findIndex(other => other.url === item.url) === index);
 
 export const Gallery = () => {
   const { t } = useLanguage();
@@ -24,7 +34,7 @@ export const Gallery = () => {
         </h2>
       </div>
       <div className="grid grid-cols-2 md:grid-cols-4 auto-rows-[170px] sm:auto-rows-[220px] gap-1 bg-border">
-        {ITEMS.map((item, i) => (
+        {gallery.map((item, i) => (
           <motion.figure
             key={item.url}
             data-testid={`gallery-item-${i + 1}`}

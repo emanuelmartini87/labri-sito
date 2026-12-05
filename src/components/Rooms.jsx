@@ -3,11 +3,15 @@ import { motion } from "framer-motion";
 import { Square } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 
+import photos from "@/data/nas-photos.json";
+
 const RoomBlock = ({ room, index, onBook }) => {
   const { t } = useLanguage();
   const rd = t(`rooms.data.${room.id}`);
   const reversed = index % 2 === 1;
-  const images = [room.image_url, room.image_url_2].filter(Boolean);
+  const images = photos[room.id]
+    ? [...new Set(photos[room.id].map(photo => photo.url))]
+    : [room.image_url, room.image_url_2].filter(Boolean);
   const [active, setActive] = useState(0);
 
   return (
@@ -33,7 +37,7 @@ const RoomBlock = ({ room, index, onBook }) => {
             className="h-[320px] sm:h-[440px] lg:h-[540px] w-full object-cover hover:scale-105 transition-transform duration-700"
           />
           {images.length > 1 && (
-            <div className="absolute bottom-3 left-3 flex gap-2">
+            <div className="absolute bottom-3 left-3 right-3 flex gap-2 overflow-x-auto">
               {images.map((img, i) => (
                 <button
                   key={img}
@@ -41,7 +45,7 @@ const RoomBlock = ({ room, index, onBook }) => {
                   data-testid={`room-thumb-${room.id}-${i + 1}`}
                   onClick={() => setActive(i)}
                   aria-label={`${rd.name}: foto ${i + 1}`}
-                  className={`h-14 w-20 overflow-hidden border transition-colors duration-300 ${
+                  className={`h-14 w-20 shrink-0 overflow-hidden border transition-colors duration-300 ${
                     i === active ? "border-white" : "border-white/40 opacity-70 hover:opacity-100"
                   }`}
                 >

@@ -1,0 +1,78 @@
+{
+  "Galleria": [
+    {
+      "name": "Colazione1.jpg",
+      "url": "/immagini/Home/Colazione1.jpg"
+    },
+    {
+      "name": "Ingresso1.jpg",
+      "url": "/immagini/Home/Ingresso1.jpg"
+    },
+    {
+      "name": "Giardino2.jpg",
+      "url": "/immagini/Home/Giardino2.jpg"
+    },
+    {
+      "name": "Giardino4.jpg",
+      "url": "/immagini/Home/Giardino4.jpg"
+    },
+    {
+      "name": "GarageMoto.jpg",
+      "url": "/immagini/Home/GarageMoto.jpg"
+    },
+    {
+      "name": "Colazione2.jpg",
+      "url": "/immagini/Home/Colazione2.jpg"
+    }
+  ],
+  "camera-1": [
+    {
+      "name": "camera1-1.jpg",
+      "url": "/immagini/camere/camera1-1.jpg"
+    },
+    {
+      "name": "camera1-2.jpg",
+      "url": "/immagini/camere/camera1-2.jpg"
+    }
+  ],
+  "camera-2": [
+    {
+      "name": "camera2-1.jpg",
+      "url": "/immagini/camere/camera2-1.jpg"
+    },
+    {
+      "name": "camera2-2.jpg",
+      "url": "/immagini/camere/camera2-2.jpg"
+    }
+  ],
+  "camera-3": [
+    {
+      "name": "camera3-1.jpg",
+      "url": "/immagini/camere/camera3-1.jpg"
+    },
+    {
+      "name": "camera3-2.jpg",
+      "url": "/immagini/camere/camera3-2.jpg"
+    }
+  ],
+  "camera-4": [
+    {
+      "name": "camera4-1.jpg",
+      "url": "/immagini/camere/camera4-1.jpg"
+    },
+    {
+      "name": "camera4-2.jpg",
+      "url": "/immagini/camere/camera4-2.jpg"
+    }
+  ],
+  "camera-5": [
+    {
+      "name": "camera5-1.jpg",
+      "url": "/immagini/camere/camera5-1.jpg"
+    },
+    {
+      "name": "camera5-2.jpg",
+      "url": "/immagini/camere/camera5-2.jpg"
+    }
+  ]
+}
